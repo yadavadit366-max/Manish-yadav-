@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Manish Yadav | Personal Website</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #0f172a;
+      color: #fff;
+      line-height: 1.6;
+    }
+
+    header {
+      text-align: center;
+      padding: 40px 20px;
+      background: #1e293b;
+    }
+
+    header img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      border: 4px solid #38bdf8;
+      margin-bottom: 15px;
+    }
+
+    header h1 {
+      font-size: 2rem;
+      margin-bottom: 5px;
+    }
+
+    header p {
+      color: #94a3b8;
+    }
+
+    section {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    h2 {
+      color: #38bdf8;
+      margin-bottom: 15px;
+    }
+
+    .card {
+      background: #1e293b;
+      padding: 20px;
+      border-radius: 10px;
+      margin-bottom: 20px;
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: scale(1.03);
+    }
+
+    ul {
+      list-style: none;
+      padding-left: 10px;
+    }
+
+    ul li::before {
+      content: "✔ ";
+      color: #38bdf8;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #020617;
+      color: #94a3b8;
+    }
+
+    button {
+      margin-top: 15px;
+      padding: 10px 20px;
+      border: none;
+      background: #38bdf8;
+      color: #000;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    button:hover {
+      background: #0ea5e9;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <img src="image.jpg" alt="Profile Picture">
+    <h1>MANISH YADAV</h1>
+    <p>Student | Kaudena, Sarlahi</p>
+  </header>
+
+  <section>
+    <h2>About Me</h2>
+    <div class="card">
+      <p>Hello! I am Manish Yadav, a student from Kaudena, Sarlahi. I believe in learning, sharing knowledge, and helping others grow.</p>
+    </div>
+
+    <h2>Core Values</h2>
+    <div class="card">
+      <ul>
+        <li>Transparent</li>
+        <li>Collaborative</li>
+      </ul>
+    </div>
+
+    <h2>Services</h2>
+    <div class="card">
+      <ul>
+        <li>Notes</li>
+        <li>Study Materials</li>
+      </ul>
+    </div>
+
+    <h2>Contact</h2>
+    <div class="card">
+      <p><strong>Phone:</strong> 9763326720</p>
+      <p><strong>Email:</strong> yadavadit366@gmail.com</p>
+      <button onclick="showMessage()">Click to Connect</button>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Manish Yadav | All Rights Reserved</p>
+  </footer>
+
+  <script>
+    function showMessage() {
+      alert("Thank you for visiting! Feel free to contact me anytime.");
+    }
+  </script>
+
+</body>
+</html>
